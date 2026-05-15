@@ -1,0 +1,201 @@
+Name,Team,Position,Age,Matches,Goals,Assists,Yellow Cards,Red Cards,Pass Accuracy,Rating,Market Value(M)
+Player_000,Man Utd,Defender,33,26,2,14,6,1,74.3,7.77,105.4
+Player_001,West Ham,Defender,31,24,4,1,0,2,94.8,8.82,13.9
+Player_002,Newcastle,Defender,19,15,4,3,8,0,93.0,8.53,34.0
+Player_003,Chelsea,Forward,18,36,23,5,2,1,77.8,8.49,72.1
+Player_004,Chelsea,Midfielder,19,17,1,4,0,2,61.7,8.3,112.1
+Player_005,Aston Villa,Midfielder,25,24,9,11,0,1,71.5,9.23,18.4
+Player_006,Aston Villa,Forward,22,37,12,14,6,2,92.7,9.34,46.7
+Player_007,West Ham,Goalkeeper,28,29,0,0,9,1,70.0,8.17,9.2
+Player_008,Aston Villa,Forward,33,27,27,0,0,2,88.9,7.03,112.1
+Player_009,Brighton,Defender,29,26,2,2,3,0,73.3,8.08,37.8
+Player_010,West Ham,Forward,19,12,4,9,5,0,82.8,7.52,67.1
+Player_011,Brighton,Midfielder,26,32,0,4,7,2,71.9,8.41,12.2
+Player_012,Aston Villa,Midfielder,32,27,12,11,6,2,63.2,6.17,96.3
+Player_013,Newcastle,Forward,21,34,19,13,6,0,64.7,6.2,7.1
+Player_014,Man Utd,Midfielder,32,11,8,0,9,0,83.8,6.59,26.9
+Player_015,Man City,Midfielder,32,24,13,9,3,1,75.1,7.69,5.0
+Player_016,Aston Villa,Midfielder,28,12,6,2,6,0,72.6,7.16,13.3
+Player_017,Man City,Defender,30,28,0,7,1,1,87.5,6.58,80.9
+Player_018,Aston Villa,Forward,32,25,3,9,3,0,78.2,8.62,33.8
+Player_019,Newcastle,Forward,31,19,25,0,9,0,76.4,7.09,59.4
+Player_020,Chelsea,Midfielder,24,33,0,11,6,2,91.1,9.31,76.2
+Player_021,Tottenham,Midfielder,20,26,1,1,6,1,73.0,7.27,58.5
+Player_022,Brighton,Forward,29,14,10,12,6,0,83.4,7.4,43.4
+Player_023,Brighton,Goalkeeper,23,23,0,0,6,1,63.4,7.46,114.8
+Player_024,Aston Villa,Defender,35,22,1,5,0,1,77.0,8.47,96.6
+Player_025,Tottenham,Forward,35,14,7,14,6,2,73.2,8.99,23.7
+Player_026,Man City,Midfielder,22,26,5,5,0,1,73.0,9.09,94.4
+Player_027,Man City,Forward,29,15,13,14,6,1,92.8,7.95,46.9
+Player_028,Arsenal,Midfielder,23,30,5,6,5,2,84.5,8.93,7.3
+Player_029,Brighton,Midfielder,21,17,14,10,6,0,62.2,6.96,46.9
+Player_030,West Ham,Midfielder,31,23,14,11,3,0,89.4,8.42,20.9
+Player_031,Newcastle,Goalkeeper,23,11,0,0,1,1,90.1,8.94,88.1
+Player_032,Man Utd,Midfielder,25,36,13,3,4,2,62.8,9.15,49.7
+Player_033,West Ham,Defender,18,10,2,10,5,0,74.1,8.46,95.9
+Player_034,Aston Villa,Midfielder,28,25,1,1,9,2,65.5,6.67,115.8
+Player_035,Chelsea,Defender,30,36,4,10,4,2,72.1,9.0,56.1
+Player_036,Chelsea,Forward,33,23,8,10,2,2,60.0,8.23,34.5
+Player_037,Brighton,Defender,22,21,2,8,8,2,81.5,7.86,73.0
+Player_038,Chelsea,Goalkeeper,30,17,0,0,9,1,67.4,9.19,63.3
+Player_039,Man City,Defender,31,21,1,1,9,2,88.7,6.11,66.1
+Player_040,Liverpool,Midfielder,18,11,7,2,0,2,93.4,6.1,51.6
+Player_041,Man City,Defender,18,15,2,14,9,1,68.6,6.75,48.4
+Player_042,Man City,Defender,29,32,1,4,3,1,93.1,7.03,37.8
+Player_043,Newcastle,Defender,29,34,1,1,1,0,84.7,8.15,109.7
+Player_044,Aston Villa,Forward,19,36,15,6,1,1,87.7,8.6,71.3
+Player_045,Aston Villa,Goalkeeper,18,30,0,0,5,1,82.0,7.07,94.8
+Player_046,West Ham,Goalkeeper,25,10,0,0,1,1,84.1,8.56,52.8
+Player_047,Chelsea,Midfielder,24,16,4,3,0,2,81.2,8.1,45.6
+Player_048,Man City,Midfielder,34,35,4,1,8,0,84.3,6.33,18.6
+Player_049,Aston Villa,Forward,21,29,18,4,3,1,66.3,8.57,59.0
+Player_050,Aston Villa,Goalkeeper,24,28,0,0,1,2,79.8,9.11,64.8
+Player_051,Aston Villa,Defender,22,26,2,8,6,2,74.3,7.09,27.5
+Player_052,Man City,Defender,26,11,1,9,2,1,60.3,6.11,29.8
+Player_053,Tottenham,Defender,32,22,4,4,9,0,79.4,6.0,46.8
+Player_054,Man Utd,Forward,27,20,12,4,8,0,88.5,9.48,102.4
+Player_055,Chelsea,Midfielder,20,20,6,5,5,1,62.4,6.9,96.7
+Player_056,Liverpool,Forward,30,26,19,5,2,2,72.0,7.61,94.0
+Player_057,Chelsea,Midfielder,28,18,4,5,2,0,88.5,7.1,64.0
+Player_058,Liverpool,Forward,35,12,24,9,3,0,66.1,6.14,106.3
+Player_059,Chelsea,Defender,19,17,4,6,4,1,83.1,8.49,6.3
+Player_060,Man Utd,Midfielder,23,27,11,14,8,1,87.3,9.19,20.9
+Player_061,Chelsea,Midfielder,30,25,8,10,7,0,71.9,7.79,55.4
+Player_062,Liverpool,Forward,35,23,24,13,0,2,63.4,8.67,93.3
+Player_063,West Ham,Defender,31,35,4,5,5,0,64.4,8.64,57.0
+Player_064,Tottenham,Defender,35,16,4,12,6,1,65.8,9.28,119.4
+Player_065,West Ham,Defender,32,35,2,5,2,0,84.4,8.69,114.5
+Player_066,Liverpool,Forward,35,30,18,0,5,2,95.0,9.25,108.3
+Player_067,Arsenal,Defender,20,32,0,11,8,1,88.6,7.62,98.5
+Player_068,Chelsea,Forward,26,18,5,1,8,0,82.8,7.18,34.5
+Player_069,Arsenal,Defender,31,27,4,1,4,1,77.4,8.85,78.8
+Player_070,Arsenal,Midfielder,33,17,1,5,3,0,90.9,6.83,7.0
+Player_071,Tottenham,Midfielder,23,20,7,8,3,1,89.5,7.14,98.5
+Player_072,Aston Villa,Midfielder,26,19,1,9,5,0,76.8,9.07,39.5
+Player_073,Chelsea,Defender,19,37,0,2,1,2,88.2,6.1,24.3
+Player_074,Man City,Midfielder,31,15,13,3,1,2,87.7,6.43,66.3
+Player_075,West Ham,Defender,18,36,3,9,4,2,82.9,8.01,73.6
+Player_076,West Ham,Midfielder,25,18,11,10,0,1,64.9,8.58,49.6
+Player_077,Chelsea,Defender,22,16,3,8,6,2,68.2,7.21,69.4
+Player_078,Man Utd,Defender,30,27,4,0,9,0,69.8,6.73,100.5
+Player_079,Tottenham,Forward,22,24,16,5,6,1,92.4,6.78,38.1
+Player_080,Chelsea,Defender,18,10,2,10,1,1,88.7,8.72,66.8
+Player_081,Man City,Midfielder,23,33,11,4,2,1,84.0,9.1,67.1
+Player_082,Man Utd,Defender,20,10,0,0,1,0,77.1,8.04,38.2
+Player_083,Brighton,Midfielder,33,17,6,2,8,0,78.7,9.23,59.2
+Player_084,Newcastle,Midfielder,27,10,11,2,1,0,61.9,7.95,33.6
+Player_085,Aston Villa,Defender,29,37,3,8,3,1,78.9,6.41,50.0
+Player_086,Arsenal,Forward,28,37,27,9,5,2,62.9,7.38,34.6
+Player_087,Aston Villa,Midfielder,26,13,0,3,4,2,79.1,6.49,38.1
+Player_088,Chelsea,Midfielder,29,36,5,9,3,2,76.5,8.21,91.9
+Player_089,Brighton,Forward,25,26,28,6,3,2,82.7,7.25,118.4
+Player_090,Newcastle,Defender,21,30,3,0,4,2,66.0,6.02,100.1
+Player_091,Newcastle,Midfielder,33,10,5,0,8,0,66.4,9.07,95.5
+Player_092,Tottenham,Defender,25,37,0,13,1,0,61.0,8.45,64.3
+Player_093,Newcastle,Midfielder,34,18,0,9,2,1,94.8,7.16,92.5
+Player_094,Tottenham,Midfielder,34,32,0,9,7,2,81.5,6.01,119.4
+Player_095,Aston Villa,Goalkeeper,24,12,0,0,9,0,71.1,7.64,34.3
+Player_096,Liverpool,Forward,25,16,6,5,6,0,75.8,6.08,104.0
+Player_097,Tottenham,Forward,31,12,7,10,9,2,69.5,9.29,27.0
+Player_098,Man Utd,Defender,34,26,0,12,2,1,71.6,8.07,36.9
+Player_099,Man Utd,Midfielder,20,27,9,6,4,2,92.7,7.84,66.5
+Player_100,West Ham,Midfielder,25,23,12,3,0,2,77.8,7.9,49.2
+Player_101,West Ham,Defender,22,23,3,5,2,0,76.3,8.97,67.5
+Player_102,Man City,Midfielder,20,32,9,13,2,1,70.1,6.84,119.4
+Player_103,Newcastle,Defender,23,14,3,2,0,1,82.8,9.07,56.2
+Player_104,Arsenal,Defender,31,35,2,9,4,1,71.8,7.34,56.3
+Player_105,Newcastle,Midfielder,18,25,4,3,4,1,63.9,9.13,109.1
+Player_106,Brighton,Forward,21,30,21,4,7,2,67.4,8.22,74.7
+Player_107,Arsenal,Forward,29,27,11,5,1,1,87.8,6.01,41.3
+Player_108,Man Utd,Goalkeeper,33,17,0,0,2,2,76.0,8.94,100.2
+Player_109,Liverpool,Midfielder,33,32,5,11,3,1,94.6,6.78,96.3
+Player_110,Newcastle,Forward,22,28,19,5,4,0,78.4,8.0,90.0
+Player_111,Liverpool,Midfielder,32,33,1,14,8,2,73.7,7.23,35.4
+Player_112,Tottenham,Defender,30,24,2,11,3,2,74.9,8.05,21.8
+Player_113,Liverpool,Forward,28,26,2,7,1,1,94.1,6.93,66.5
+Player_114,Newcastle,Defender,18,27,4,5,3,0,87.3,8.7,7.6
+Player_115,West Ham,Forward,31,17,23,11,4,2,65.9,8.59,77.5
+Player_116,Brighton,Goalkeeper,21,17,0,0,6,1,78.8,8.55,52.9
+Player_117,Newcastle,Midfielder,23,28,8,7,7,0,84.5,6.66,85.5
+Player_118,Tottenham,Forward,18,13,2,5,9,0,91.3,6.14,81.7
+Player_119,West Ham,Goalkeeper,31,26,0,0,1,0,93.4,6.66,37.2
+Player_120,Aston Villa,Midfielder,35,10,6,3,8,0,91.0,7.88,15.4
+Player_121,Tottenham,Defender,28,31,0,3,6,1,86.3,7.22,116.5
+Player_122,Man Utd,Midfielder,25,19,10,12,8,1,91.8,8.02,2.8
+Player_123,West Ham,Forward,25,35,4,9,4,2,77.9,6.65,47.3
+Player_124,Newcastle,Forward,20,23,12,10,3,1,64.1,6.07,64.2
+Player_125,Brighton,Forward,30,34,25,11,5,1,74.2,6.24,58.9
+Player_126,Liverpool,Forward,20,26,4,6,9,2,94.5,6.09,91.9
+Player_127,Tottenham,Forward,25,19,22,9,5,0,66.7,7.85,111.9
+Player_128,Tottenham,Forward,23,11,25,4,6,1,89.9,6.49,95.0
+Player_129,Brighton,Goalkeeper,25,30,0,0,3,1,77.0,8.97,93.4
+Player_130,Chelsea,Forward,27,26,5,12,8,2,63.5,7.81,46.3
+Player_131,Aston Villa,Midfielder,21,25,5,12,2,2,92.8,7.67,103.6
+Player_132,Aston Villa,Forward,18,24,15,2,7,2,62.1,6.14,89.0
+Player_133,West Ham,Forward,27,20,28,12,7,2,87.9,9.11,38.9
+Player_134,Man Utd,Defender,23,36,2,7,7,2,94.8,7.26,11.5
+Player_135,Aston Villa,Goalkeeper,21,35,0,0,9,1,72.3,9.39,46.5
+Player_136,Tottenham,Midfielder,33,13,13,11,2,1,72.8,6.84,73.1
+Player_137,West Ham,Forward,26,12,3,12,2,1,70.6,9.08,21.9
+Player_138,Newcastle,Goalkeeper,22,29,0,0,6,1,67.0,6.09,93.9
+Player_139,Arsenal,Forward,26,15,3,14,8,2,84.5,8.05,91.6
+Player_140,Man City,Midfielder,19,23,8,10,0,0,60.4,6.79,75.5
+Player_141,Tottenham,Midfielder,20,12,3,2,6,1,61.4,9.38,106.5
+Player_142,Chelsea,Defender,32,10,1,8,8,0,66.6,8.37,26.3
+Player_143,Man City,Defender,29,18,1,2,5,2,86.4,7.25,32.2
+Player_144,Tottenham,Defender,31,16,0,2,1,0,82.1,6.57,16.1
+Player_145,Aston Villa,Midfielder,26,21,9,0,8,1,88.6,9.32,63.5
+Player_146,Liverpool,Defender,29,32,4,7,8,1,87.9,7.67,38.5
+Player_147,Brighton,Defender,18,10,4,7,6,1,61.5,9.28,29.4
+Player_148,Man Utd,Defender,28,31,0,3,9,0,92.6,6.11,9.4
+Player_149,West Ham,Defender,27,21,0,5,5,2,87.0,8.49,119.1
+Player_150,Man City,Forward,35,11,28,10,0,0,93.7,8.17,98.2
+Player_151,Arsenal,Midfielder,19,24,7,1,8,1,64.5,7.86,39.8
+Player_152,Man City,Midfielder,29,28,6,12,5,1,78.2,7.58,49.6
+Player_153,Aston Villa,Midfielder,22,33,5,2,0,0,69.5,9.43,67.7
+Player_154,Newcastle,Defender,19,13,0,1,2,0,73.4,9.14,7.2
+Player_155,Arsenal,Forward,27,20,17,1,6,1,87.1,6.69,45.7
+Player_156,West Ham,Defender,32,12,0,4,9,1,75.1,8.32,69.4
+Player_157,West Ham,Midfielder,20,36,11,13,3,1,81.8,9.29,115.4
+Player_158,Tottenham,Defender,27,27,0,9,7,0,88.3,7.37,115.7
+Player_159,Liverpool,Forward,29,16,16,9,6,2,77.4,7.8,91.2
+Player_160,Man City,Midfielder,19,20,10,13,0,2,65.2,8.0,7.1
+Player_161,Man City,Forward,20,24,26,5,7,2,65.0,9.21,72.8
+Player_162,West Ham,Forward,35,35,12,3,8,0,87.5,6.87,55.8
+Player_163,Liverpool,Goalkeeper,23,36,0,0,4,0,71.4,8.53,78.2
+Player_164,Liverpool,Midfielder,33,31,2,0,7,2,81.5,7.08,48.0
+Player_165,Tottenham,Defender,24,24,1,2,2,1,89.8,7.84,60.2
+Player_166,Chelsea,Midfielder,32,24,7,10,8,2,82.8,8.36,54.2
+Player_167,Arsenal,Forward,35,17,26,7,1,0,87.0,7.41,17.0
+Player_168,Man City,Defender,34,20,4,2,2,2,90.5,6.66,87.1
+Player_169,Man Utd,Forward,34,23,5,13,0,0,72.8,6.87,1.9
+Player_170,Brighton,Defender,23,34,1,3,5,1,63.0,8.34,58.2
+Player_171,Aston Villa,Forward,35,22,10,12,9,1,66.0,6.26,99.9
+Player_172,Liverpool,Defender,25,18,1,14,9,0,79.0,6.44,94.5
+Player_173,Man Utd,Forward,20,34,28,10,4,1,77.0,6.67,40.0
+Player_174,West Ham,Midfielder,22,34,1,4,3,1,81.3,8.46,63.8
+Player_175,Chelsea,Goalkeeper,32,35,0,0,1,0,85.0,8.27,109.3
+Player_176,Newcastle,Midfielder,19,19,10,9,4,1,85.9,8.82,37.9
+Player_177,Aston Villa,Defender,25,20,3,8,0,0,62.6,9.31,70.1
+Player_178,Liverpool,Defender,18,34,1,13,3,0,73.5,8.16,112.2
+Player_179,Man City,Forward,35,24,15,0,9,0,60.6,8.79,114.5
+Player_180,Arsenal,Defender,28,35,3,9,8,2,81.8,8.89,81.9
+Player_181,Aston Villa,Goalkeeper,34,13,0,0,1,1,89.1,7.98,117.7
+Player_182,Man City,Forward,27,25,29,1,2,0,63.9,7.36,93.3
+Player_183,Man City,Midfielder,18,20,4,12,0,0,92.8,8.85,116.9
+Player_184,West Ham,Midfielder,29,11,4,12,5,2,67.7,7.21,80.9
+Player_185,Brighton,Defender,30,20,0,1,7,2,89.3,8.18,78.7
+Player_186,Arsenal,Forward,18,20,18,10,5,0,64.4,7.51,7.9
+Player_187,Man City,Midfielder,30,26,14,9,2,1,61.5,6.42,59.3
+Player_188,Tottenham,Defender,31,37,1,10,9,1,88.5,6.35,40.3
+Player_189,Tottenham,Defender,34,22,2,2,1,2,70.0,6.37,6.4
+Player_190,Man City,Forward,32,27,4,7,7,2,79.9,6.82,76.6
+Player_191,West Ham,Defender,33,18,3,2,6,0,83.3,6.25,116.6
+Player_192,Man City,Forward,28,21,17,11,4,0,67.0,8.49,69.0
+Player_193,Brighton,Defender,28,26,0,0,6,0,91.2,7.04,43.2
+Player_194,Man Utd,Midfielder,33,35,4,6,3,1,76.6,8.39,113.5
+Player_195,Tottenham,Forward,30,18,11,10,7,1,73.1,8.48,82.1
+Player_196,Liverpool,Defender,29,33,4,2,2,2,64.1,8.4,19.7
+Player_197,Man Utd,Defender,18,14,4,12,6,2,77.1,8.7,73.2
+Player_198,Man City,Defender,18,30,3,0,2,0,93.0,7.81,102.9
+Player_199,Aston Villa,Goalkeeper,25,26,0,0,6,1,78.0,8.46,93.5
